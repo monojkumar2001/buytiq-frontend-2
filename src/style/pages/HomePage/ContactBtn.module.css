@@ -1,0 +1,110 @@
+.contact_us_btn {
+    position: relative;
+}
+
+.red_filter {
+    width: 345.517px;
+    height: 345.517px;
+    border-radius: 345.517px;
+    background: #ea5454;
+    filter: blur(232px);
+    position: absolute;
+    right: -200px;
+    top: -100px;
+}
+.green_filter {
+    width: 345.517px;
+    height: 345.517px;
+    border-radius: 345.517px;
+    background: var(--primary-color);
+    filter: blur(232px);
+    position: absolute;
+    left: -200px;
+    top: -100px;
+}
+.contact_us_btn_wrapper {
+    text-align: center;
+    padding: 0px 80px 50px 80px;
+    background: var(--main-color);
+    background-image: url('../../../../public/assets/images/contact-btn-bg.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    border-radius: 10px;
+    color: var(--black-color);
+}
+.contact_us_btn_con {
+    background: rgb(120 40 227);
+    backdrop-filter: blur(40.346214294433594px);
+    color: var(--black-color);
+    border-radius: 30px;
+    background-image: url('../../../../public/assets/images/home/join-bg.png');
+    background-position: 50%;
+    background-size: cover;
+    overflow: clip;
+}
+.contact_us_btn_wrap {
+    backdrop-filter: blur(30px);
+    padding: 30px 20px 50px 20px;
+}
+
+.contact_us_btn_wrapper h2 {
+    font-size: 50px;
+    color: var(--white-color);
+    line-height: 140%;
+    font-weight: 700;
+}
+.contact_us_btn_wrapper .contact_us_btn_con p {
+    font-weight: 500;
+    color: var(--white-color);
+}
+@media screen and (max-width: 992px) {
+    .green_filter {
+        display: none;
+    }
+    .red_filter {
+        display: none;
+    }
+}
+
+.contact_us_btn_wrapper p {
+    font-size: 16px;
+}
+
+.ContactUsBtn {
+    background: var(--white-color);
+    padding: 12px 35px;
+    border-radius: 6px;
+    transition: 0.3s;
+    color: var(--primary-color);
+    margin-top: 20px;
+}
+.ContactUsBtn a {
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--primary-color);
+    font-size: 18px;
+}
+@media screen and (max-width: 768px) {
+    .contact_us_btn_wrapper h2 {
+        font-size: 30px;
+        line-height: 140%;
+    }
+    .contact_us_btn_wrapper {
+        padding: 20px 20px;
+        border-radius: 10px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .contact_us_btn_wrapper h2 {
+        font-size: 20px;
+        line-height: 140%;
+    }
+    .contact_us_btn_con {
+        border-radius: 10px;
+    }
+    .ContactUsBtn a {
+        font-weight: 500;
+        font-size: 16px;
+    }
+}

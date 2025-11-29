@@ -1,0 +1,122 @@
+.why_chose {
+    position: relative;
+}
+.red_filter {
+    width: 345.517px;
+    height: 345.517px;
+    border-radius: 345.517px;
+    background: #ea5454;
+    filter: blur(232px);
+    position: absolute;
+    right: -200px;
+    top: -100px;
+}
+
+.cpt_6 {
+    padding-top: 100px;
+}
+
+.left_title {
+    margin-bottom: 25px;
+    text-align: center;
+}
+h2.sec_title_left {
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 150%;
+}
+h2.sec_title_left span {
+    background: var(--main-color);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.who_chose_list {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 50px 20px;
+}
+.chose_list_item {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    grid-gap: 20px;
+    gap: 20px;
+    width: 100%;
+    cursor: pointer;
+    margin-bottom: 20px;
+    position: relative;
+    padding: 40px 20px 20px 20px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 7px;
+    height: 100%;
+    box-shadow: 1px 6px 25px -5px #f3e8ff, 1px 6px 5px -6px #f3e8ff;
+    transition: 0.4s;
+}
+
+.chose_list_item:hover {
+    transform: translateY(-10px);
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 4px 7px #7a22e675, 0 8px 30px #a16deb66;
+}
+.chose_item_icon {
+    position: absolute;
+    top: -28px;
+    width: 55px;
+    height: 55px;
+    clip-path: polygon(100% 0, 100% 86%, 81% 100%, 0 100%, 0 0);
+    background: #ddc7f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: 18px;
+    border-radius: 4px;
+}
+.chose_list_item .chose_list_item_content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 10px;
+    line-height: 140%;
+}
+
+.chose_right_img img {
+    width: 100%;
+    height: 100%;
+}
+
+.chose_right_img {
+    text-align: center;
+}
+
+@media screen and (max-width: 992px) {
+    .who_chose_list {
+        margin-top: 80px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px 20px;
+    }
+    .cpt_6 {
+        padding-top: 80px;
+    }
+    .red_filter {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .cpt_6 {
+        padding-top: 60px;
+    }
+    h2.sec_title_left {
+        font-size: 35px;
+    }
+}
+@media screen and (max-width: 568px) {
+    .who_chose_list {
+        margin-top: 60px;
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,178 @@
+.footer_area {
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.footer_wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 45px 0 30px 0;
+    color: #1e1e1e;
+    grid-gap: 30px;
+}
+
+.footer_list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer_item_title {
+    font-size: 25px;
+    color: var(--white-color);
+    font-weight: 600;
+}
+.footer_item_List {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.footer_item_List a {
+    color: var(--white-color);
+    cursor: pointer;
+    font-weight:400;
+    font-size: 17px;
+    transition: 0.4s;
+}
+.footer_item_List a:hover {
+    /* background: linear-gradient(90deg, #6c54ea 34.79%, #751ee4 100%); */
+    color: var(--white-color);
+    /* background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; */
+    text-decoration: underline !important;
+}
+/* // ==================last footer=================== */
+.last_footer {
+    border-top: 1px solid var(--white-color);
+    padding: 25px 0 50px;
+}
+.rowf {
+    display: grid;
+    align-items: flex-start;
+    grid-template-columns: 1fr 1fr;
+}
+.last_footer_content p {
+    font-weight: 500;
+    padding-top: 10px;
+    color: var(--white-color);
+}
+.right_footer_social {
+    display: flex;
+    justify-content: flex-end;
+    color: #292929;
+    margin-right: 30px;
+}
+.footer_links {
+    display: flex;
+    margin-top: 20px;
+}
+
+.footer_links a {
+    width: 40px;
+    height: 40px;
+    background: var(--white-color);
+    border-radius: 50%;
+    color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    font-size: 20px;
+}
+
+/* // ======================end footer ================== */
+
+.end_footer_content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.end_footer_content h3 {
+    font-size: 20px;
+    color: #000000;
+}
+.find_expert_btn {
+    background: var(--main-color);
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 35px 0 35px 35px;
+    color: var(--white-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+.find_expert_btn:hover {
+    color: var(--white-color);
+}
+.find_expert_btn::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 78%;
+    height: 93%;
+    background: var(--main-color);
+    animation: social-pulse 1500ms ease-out infinite;
+    border-radius: 35px 0 35px 35px;
+    -webkit-animation: social-pulse 1500ms ease-out infinite;
+    z-index: -1;
+}
+@keyframes social-pulse {
+    0% {
+        transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.5);
+        opacity: 0;
+        -webkit-transform: translateX(-50%) translateY(-50%) translateZ(0)
+            scale(1.5);
+        -moz-transform: translateX(-50%) translateY(-50%) translateZ(0)
+            scale(1.5);
+        -ms-transform: translateX(-50%) translateY(-50%) translateZ(0)
+            scale(1.5);
+        -o-transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.5);
+    }
+}
+@media screen and (max-width: 992px) {
+    .footer_wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 50px 0;
+        grid-gap: 30px;
+    }
+    .rowf {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+    .footer_links {
+        margin-top: 0px;
+    }
+    .Footer_footer_area__cISHB {
+        padding-bottom: 50px;
+    }
+    .right_footer_social {
+        justify-content: center;
+    }
+    .last_footer {
+        padding: 15px 0;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .footer_wrapper {
+        gap: 10px;
+    }
+    .last_footer_content {
+        text-align: center;
+    }
+
+    .end_footer_content h3 {
+        display: none;
+    }
+}
